@@ -502,7 +502,8 @@
 
 **Matrix3.h**
 
-'''c++
+```c++
+
 #pragma once
 #include <cmath>
 #include "Vector2.h"
@@ -589,13 +590,14 @@ public:
 
 
 };
-'''
+
+```
 
 
 
 **Vector2.h**
 
-'''c++
+```c++
 #pragma once
 #include <cmath>
 
@@ -632,12 +634,13 @@ public:
 
 };
 Vector2 operator *(float, Vector2);
-'''
+
+```
 
 
 **Vector3.h**
 
-'''c++
+```c++
 #pragma once
 #include <cmath>
 
@@ -676,12 +679,12 @@ public:
 
 };
 Vector3 operator *(float, Vector3);
-'''
+```
 
 
 **Vector4.h**
 
-'''c++
+```c++
 #pragma once
 #include <cmath>
 
@@ -724,12 +727,12 @@ public:
 };
 
 Vector4 operator *(float, Vector4);
-'''
+```
 
 
 **Matrix3.cpp**
 
-'''c++
+```c++
 #include "Matrix3.h"
 
 Matrix3::Matrix3()
@@ -929,14 +932,14 @@ void Matrix3::setRotateX(float rad)
 	}
 
 }
-'''
+```
 
 
 
 
 **Matrix4.cpp**
 
-'''c++
+```c++
 #include "Matrix4.h"
 
 Matrix4::Matrix4()
@@ -1196,13 +1199,14 @@ void Matrix4::setRotateZ(float rad)
 	}
 
 }
-'''
+
+```
 
 
 
 **Vector2.cpp**
 
-'''c++
+```c++
 #include "Vector2.h"
 #include <cmath>
 
@@ -1338,13 +1342,13 @@ Vector2 operator*(float rhs, Vector2 stndin)
 	Vector2 prod = Vector2(prod1, prod2);
 	return prod;
 }
-'''
+```
 
 
 
 **Vector3.cpp**
 
-'''c++
+```c++
 #include "Vector3.h"
 #include <cmath>
 
@@ -1506,14 +1510,14 @@ Vector3 operator*(float rhs, Vector3 stndin)
 	}
 
 }
-'''
+```
 
 
 
 
 **Vector4.cpp**
 
-'''c++
+```c++
 #include "Vector4.h"
 #include <cmath>
 
@@ -1696,4 +1700,5 @@ Vector4 operator*(float rhs, Vector4 stndin)
 	}
 
 }
-'''
+
+```
