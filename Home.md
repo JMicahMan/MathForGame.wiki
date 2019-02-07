@@ -7,16 +7,24 @@
 ## I. Requirements
 
 1.  Description of Problem
+
     -**Name**: MathForGames
+	
     -**Problem Statement**: Make a Math Library
-    -**Problem Specifications**: Make it to have a -Vector2,Vector3,Vector4 as well as a Matrix3
+
+    -**Problem Specifications**: Make it to have a 
+	Vector2,Vector3,Vector4 as well as a Matrix3
     and Matrix4
 
+
 2. Input Information
+
     -*N/A
 3. Output Information
+
     -*N/A
 4. User Interface Information
+
     -*N/A
 
 
@@ -154,7 +162,7 @@
          -operator *()
 
 
-    Vector4
+    -Vector4
 
          -- xpos1
 
@@ -485,11 +493,15 @@
                 Range of Acceptable Values: float values                        
 
 3. User Interface GIF
-    *N/A
+
+    -N/A
+
 
 ##III. Implementation Documentation
 
+
 **Matrix3.h**
+
 '''c++
 #pragma once
 #include <cmath>
@@ -536,6 +548,7 @@ public:
 
 
 **Matrix4.h**
+
 '''c++
 #pragma once
 #include <cmath>
@@ -581,6 +594,7 @@ public:
 
 
 **Vector2.h**
+
 '''c++
 #pragma once
 #include <cmath>
@@ -622,6 +636,7 @@ Vector2 operator *(float, Vector2);
 
 
 **Vector3.h**
+
 '''c++
 #pragma once
 #include <cmath>
@@ -665,6 +680,7 @@ Vector3 operator *(float, Vector3);
 
 
 **Vector4.h**
+
 '''c++
 #pragma once
 #include <cmath>
@@ -712,6 +728,7 @@ Vector4 operator *(float, Vector4);
 
 
 **Matrix3.cpp**
+
 '''c++
 #include "Matrix3.h"
 
@@ -918,6 +935,7 @@ void Matrix3::setRotateX(float rad)
 
 
 **Matrix4.cpp**
+
 '''c++
 #include "Matrix4.h"
 
@@ -1183,6 +1201,7 @@ void Matrix4::setRotateZ(float rad)
 
 
 **Vector2.cpp**
+
 '''c++
 #include "Vector2.h"
 #include <cmath>
@@ -1324,6 +1343,7 @@ Vector2 operator*(float rhs, Vector2 stndin)
 
 
 **Vector3.cpp**
+
 '''c++
 #include "Vector3.h"
 #include <cmath>
@@ -1492,6 +1512,7 @@ Vector3 operator*(float rhs, Vector3 stndin)
 
 
 **Vector4.cpp**
+
 '''c++
 #include "Vector4.h"
 #include <cmath>
