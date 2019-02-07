@@ -25,96 +25,179 @@
 1. System Architecture
     -Matrix3
          -- MatDat
-         -- TempDat
+
+		 -- TempDat
+
          -+ Matrix3()
+
          -+ Matrix3()
+
          -+ Matrix3()
+
          -+ operator*()
+
          -+ operator*()
+
          -+ operator float*()
+
          -+ operator[] ()
+
          -+ setRotateZ()
+
          -+ setRotateY()
+
          -+ setRotateX()
+
 
     -Matrix4
+
          -- MatDat
+
          -- TempDat
+
          -+ Matrix4()
+
          -+ Matrix4()
+
          -+ Matrix4()
+
          -+ operator*()
+
          -+ operator*()
+
          -+ operator float*()
+
          -+ operator[] ()
+
          -+ setRotateX()
+
          -+ setRotateY()
+
          -+ setRotateZ()
      
+
     -Vector2
+
          -- xpos1
+
          -- ypos1
+
          -+ Vector2()
+
          -+ Vector2()
+
          -+ getx()
+
          -+ gety()
+
          -+ operator+()
+
          -+ operator-()
+
          -+ operator*()
+
          -+ operator==()
+
          -+ operator!=()
+
          -+ magnitude()
+
          -+ normalise()
+
          -+ dot()
+
          -+ operator[]()
+
          -+ operator float*()
+
          -operator *()
+
 
     -Vector3
+
          -- xpos1
+
          -- ypos1
+
          -- zpos1
+
          -+ Vector3()
+
          -+ Vector3()
+
          -+ getx()
+
          -+ gety()
+
          -+ operator+()
+
          -+ operator-()
+
          -+ operator*()
+
          -+ operator==()
+
          -+ operator!=()
+
          -+ magnitude()
+
          -+ normalise()
+
          -+ dot()
+
          -+ cross()
+
          -+ operator[]()
+
          -+ operator float*()
+
          -operator *()
 
+
     Vector4
+
          -- xpos1
+
          -- ypos1
+
          -- zpos1
+
          -- wpos1
+
          -+ Vector4()
+
          -+ Vector4()
+
          -+ getx()
+
          -+ gety()
+
     	 -+ operator+()
+
          -+ operator-()
+
          -+ operator*()
+
          -+ operator==()
+
          -+ operator!=()
+
          -+ magnitude()
+
          -+ normalise()
+
          -+ dot()
+
          -+ cross()
+
          -+ operator[]()
+
          -+ operator float*()
+
            -operator *()
 
 
-    2. Object Information
+    Object Information
 
 
         Class: Matrix3
