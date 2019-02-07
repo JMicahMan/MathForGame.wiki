@@ -4,117 +4,119 @@
 | Math for Games  |
 
 
-##I. Requirements
+## I. Requirements
 
 1.  Description of Problem
-    **Name**: MathForGames
-    **Problem Statement**: Make a Math Library
-    **Problem Specifications**: Make it to have a Vector2,Vector3,Vector4 as well as a Matrix3
+    -**Name**: MathForGames
+    -**Problem Statement**: Make a Math Library
+    -**Problem Specifications**: Make it to have a -Vector2,Vector3,Vector4 as well as a Matrix3
     and Matrix4
 
 2. Input Information
-    *N/A
+    -*N/A
 3. Output Information
-    *N/A
+    -*N/A
 4. User Interface Information
-    *N/A
+    -*N/A
 
 
 ##II. Design
 
 1. System Architecture
-    Matrix3
-         - MatDat
-         - TempDat
-         + Matrix3()
-         + Matrix3()
-         + Matrix3()
-         + operator*()
-         + operator*()
-         + operator float*()
-         + operator[] ()
-         + setRotateZ()
-         + setRotateY()
-         + setRotateX()
+    -Matrix3
+         -- MatDat
+         -- TempDat
+         -+ Matrix3()
+         -+ Matrix3()
+         -+ Matrix3()
+         -+ operator*()
+         -+ operator*()
+         -+ operator float*()
+         -+ operator[] ()
+         -+ setRotateZ()
+         -+ setRotateY()
+         -+ setRotateX()
 
-    Matrix4
-         - MatDat
-         - TempDat
-         + Matrix4()
-         + Matrix4()
-         + Matrix4()
-         + operator*()
-         + operator*()
-         + operator float*()
-         + operator[] ()
-         + setRotateX()
-         + setRotateY()
-         + setRotateZ()
+    -Matrix4
+         -- MatDat
+         -- TempDat
+         -+ Matrix4()
+         -+ Matrix4()
+         -+ Matrix4()
+         -+ operator*()
+         -+ operator*()
+         -+ operator float*()
+         -+ operator[] ()
+         -+ setRotateX()
+         -+ setRotateY()
+         -+ setRotateZ()
      
-    Vector2
-         - xpos1
-         - ypos1
-         + Vector2()
-         + Vector2()
-         + getx()
-         + gety()
-         + operator+()
-         + operator-()
-         + operator*()
-         + operator==()
-         + operator!=()
-         + magnitude()
-         + normalise()
-         + dot()
-         + operator[]()
-         + operator float*()
-           operator *()
+    -Vector2
+         -- xpos1
+         -- ypos1
+         -+ Vector2()
+         -+ Vector2()
+         -+ getx()
+         -+ gety()
+         -+ operator+()
+         -+ operator-()
+         -+ operator*()
+         -+ operator==()
+         -+ operator!=()
+         -+ magnitude()
+         -+ normalise()
+         -+ dot()
+         -+ operator[]()
+         -+ operator float*()
+         -operator *()
 
-    Vector3
-         - xpos1
-         - ypos1
-         - zpos1
-         + Vector3()
-         + Vector3()
-         + getx()
-         + gety()
-         + operator+()
-         + operator-()
-         + operator*()
-         + operator==()
-         + operator!=()
-         + magnitude()
-         + normalise()
-         + dot()
-         + cross()
-         + operator[]()
-         + operator float*()
-         operator *()
+    -Vector3
+         -- xpos1
+         -- ypos1
+         -- zpos1
+         -+ Vector3()
+         -+ Vector3()
+         -+ getx()
+         -+ gety()
+         -+ operator+()
+         -+ operator-()
+         -+ operator*()
+         -+ operator==()
+         -+ operator!=()
+         -+ magnitude()
+         -+ normalise()
+         -+ dot()
+         -+ cross()
+         -+ operator[]()
+         -+ operator float*()
+         -operator *()
 
     Vector4
-         - xpos1
-         - ypos1
-         - zpos1
-         - wpos1
-         + Vector4()
-         + Vector4()
-         + getx()
-         + gety()
-    	 + operator+()
-         + operator-()
-         + operator*()
-         + operator==()
-         + operator!=()
-         + magnitude()
-         + normalise()
-         + dot()
-         + cross()
-         + operator[]()
-         + operator float*()
-         operator *()
+         -- xpos1
+         -- ypos1
+         -- zpos1
+         -- wpos1
+         -+ Vector4()
+         -+ Vector4()
+         -+ getx()
+         -+ gety()
+    	 -+ operator+()
+         -+ operator-()
+         -+ operator*()
+         -+ operator==()
+         -+ operator!=()
+         -+ magnitude()
+         -+ normalise()
+         -+ dot()
+         -+ cross()
+         -+ operator[]()
+         -+ operator float*()
+           -operator *()
 
 
-    Object Information
+    2. Object Information
+
+
         Class: Matrix3
             Name: MatDat
                 Description: Holds data for Matrix3
@@ -399,7 +401,7 @@
                 Type: float                       
                 Range of Acceptable Values: float values                        
 
-2. User Interface GIF
+3. User Interface GIF
     *N/A
 
 ##III. Implementation Documentation
